@@ -1,0 +1,19 @@
+import { GradientBlobs } from "@/components/gradient-blobs"
+import { Navbar } from "@/components/navbar"
+import { HeroSection } from "@/components/hero-section"
+import { FeaturesSection } from "@/components/features-section"
+import { PricingSection } from "@/components/pricing-section"
+import { Footer } from "@/components/footer"
+
+export default function LandingPage() {
+  return (
+    <main className="relative min-h-screen overflow-hidden">
+      <GradientBlobs />
+      <Navbar />
+      <HeroSection />
+      <FeaturesSection />
+      <PricingSection />
+      <Footer />
+    </main>
+  )
+}
